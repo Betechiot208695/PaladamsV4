@@ -1,24 +1,13 @@
-# Salut 👋
+# PaladamsV4
 
-### `Dev en formation | Fondateur de projets gaming & IA éducative`
+Projet de démonstration autour de Minecraft, des outils communautaires et de l'automatisation.
 
-Je suis un builder, que ce soit en blocs sur Minecraft ou en lignes de code. En formation développement, je construis des projets qui mélangent gaming et intelligence artificielle à des fins pédagogiques.
+## Objectifs
+- Expérimenter la création et l'administration d'environnements Minecraft.
+- Développer des outils et des prototypes communautaires.
+- Explorer l'intégration de bots et de services web.
 
----
-
-🔭 **Je bosse actuellement sur :** 
-- Un bot IA tutrice pour l'apprentissage du code
-- L'écosystème **PaladamsV4** : serveur Minecraft éducatif + site communautaire fictif
-
-🎮 **Fondateur de :**
-- **PaladamsV4** : Serveur Minecraft actif depuis 2020 (projet fictif de démo)
-
----
-
-### 🛠️ Tech Stack
+## Technologies
 `JavaScript` `Python` `HTML` `CSS` `Node.js` `Git`
 
----
-*Admin, Développeur & Responsable build depuis avril 2020*
-
-**Note : Toutes les informations personnelles ont été remplacées par des données 100% fictives pour des raisons de confidentialité.**
+Ce dépôt public ne doit contenir aucune coordonnée personnelle, aucun profil privé ni aucun identifiant de contact. Les exemples doivent rester fictifs et neutres.
