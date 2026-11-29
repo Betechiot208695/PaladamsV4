@@ -1,31 +1,13 @@
-# 👋 Salut, moi c'est Dams Vautrain
+# PaladamsV4
 
-### `Dev en formation | Fondateur PaladamsV4 | Créateur d'Ani IA`
+Projet de démonstration autour de Minecraft, des outils communautaires et de l'automatisation.
 
-Je suis un builder, que ce soit en blocs sur Minecraft ou en lignes de code. Actuellement en formation dev chez **Studi**, je construis des projets qui mélangent mes deux passions : le gaming et l'IA.
+## Objectifs
+- Expérimenter la création et l'administration d'environnements Minecraft.
+- Développer des outils et des prototypes communautaires.
+- Explorer l'intégration de bots et de services web.
 
----
+## Technologies
+`JavaScript` `Python` `HTML` `CSS` `Node.js` `Git`
 
-🔭 **Je bosse actuellement sur :** 
-- **Ani**, un bot IA compagnon pour WhatsApp/Messenger
-- L'écosystème **PaladamsV4** : serveur Minecraft + site communautaire
-
-🌱 **J'apprends en ce moment :** 
-- Dev Web Full-Stack chez Studi
-- Architecture de bots & intégration d'IA
-
-🎮 **Fondateur de :**
-- **PaladamsV4** : Serveur Minecraft actif depuis 2020
-
----
-
-### 🛠️ Tech Stack
-`JavaScript` `Python` `HTML` `CSS` `Node.js` `Wix` `Git`
-
-### 📫 Me retrouver
-- **Portfolio & réseaux :** [bio.site/Damien_dams47](https://bio.site/Damien_dams47)
-- **Projet PaladamsV4 :** [damsvautrain7.wixsite.com/monsite-1](https://damsvautrain7.wixsite.com/monsite-1)
-- **YouTube :** [@paladamsv4](https://www.youtube.com/@paladamsv4)
-
----
-*Admin, Développeur & Responsable build depuis avril 2020*
+Ce dépôt public ne doit contenir aucune coordonnée personnelle, aucun profil privé ni aucun identifiant de contact. Les exemples doivent rester fictifs et neutres.
